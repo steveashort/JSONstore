@@ -1,0 +1,15 @@
+[[endpoints]]
+path = "a_random_sha256_string_here"
+repo_owner = "your_username"
+repo_name = "your_repo"
+branch = "main"
+target_path = "data/"
+github_token = "ghp_your_github_token"
+
+[[endpoints]]
+path = "another_random_sha256_string"
+repo_owner = "another_user"
+repo_name = "another_repo"
+branch = "master"
+target_path = "status_updates/"
+github_token = "ghp_another_token"
